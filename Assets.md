@@ -14,22 +14,23 @@ Since Spine doesn't support multiple resolution images, just use basic version i
 
 ## Organising images in the Spine project
 
-### Skins 
-When you have skins, it will be a good idea to spread out the images for a particular skin in the folder with appropriate name. Images that are used independently of skins can be placed simply in the root of the `Images` folder, later in the Xcode project it will be the `default` atlas:
+### Default skin
 
-*images/wiki/assets/spine_wiki_assets_spine_skins*
+The Spine project always has a default skin that is created automatically. All images in the root of the `Images` folder must be added to the `default` atlas in the Xcode project later:
 
-### Default atlas
+*spine_wiki_assets_spine_default*
 
-If you have no skins for the character. In this case, simply place all images in the `Images` folder of the Spine project. Later, they will be used as the `default` atlas in Xcode:
+### Named skin
 
-*images/wiki/assets/spine_wiki_assets_spine_no_skins*
-
-### Atlases with certain names
-
-Images for atlases with a certain name are added to subfolders inside the `Images` folder:
+For each of the skin with the certain name, create a folder with an appropriate name and put all the images for this skin in it:
 
 *images/wiki/assets/spine_wiki_assets_spine_no_default*
+
+### Multiple skins 
+
+If you have several skins, you must spread out images on folders with the appropriate names. Images not related to any particular skins should be in the root of folder `Images`:
+
+*images/wiki/assets/spine_wiki_assets_spine_skins*
 
 >Technically it doesn't matter how you organize the images in the Spine project. Spine itself there are no restrictions for this. We just organize the images in such a way that they are easier to spread out into Xcode atlases, and we could have them properly loaded into SpriteKit.
 
