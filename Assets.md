@@ -1,5 +1,3 @@
-# Assets
-
 The library uses the native SpriteKit texture atlases ([SKTextureAtlas](https://developer.apple.com/documentation/spritekit/sktextureatlas)), and the opportunities for adding and editing sprite atlases in Xcode IDE.
 
 >Texture atlases of the Spine application itself are not used by the library. So you don't even have to worry about exporting them from there.
