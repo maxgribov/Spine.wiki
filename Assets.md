@@ -16,7 +16,7 @@ Since Spine doesn't support multiple resolution images, just use basic version i
 
 ### Default skin
 
-The Spine project always has a default skin that is created automatically. All images in the root of the `Images` folder must be added to the `default` atlas in the Xcode project later:
+The Spine project always has a default skin named **default** that is created automatically. All images in the root of the `Images` folder must be added to the `default` atlas in the Xcode project later:
 
 *spine_wiki_assets_spine_default*
 
