@@ -14,23 +14,63 @@ Apple devices have screens with different resolutions, so we usually have to pre
 
 Since Spine doesn't support multiple resolution images, just use basic version image as `orange_bottle.png` from the example above. Use version `@2x` or `@3x` will lead to the fact that the size of the character when you import in Xcode will be incorrect.
 
-## Organizing assets in the Spine project
-
-### No skins
-
-The simplest option when you have no skins for the character. In this case, simply place all images in the `Images` folder of the Spine project. Later, they will be used as the `default` atlas in Xcode:
-
-*images/wiki/assets/spine_wiki_assets_spine_no_skins*
-
-### No default atlas
-The second option is to use sub-folders inside the folder Images to group images in subsequent atlases:
-
-*images/wiki/assets/spine_wiki_assets_spine_no_default*
+## Organising images in the Spine project
 
 ### Skins 
-And finally when you have skins, it will be a good idea to spread out the images for a particular skin in the folder with appropriate name. Images that are used independently of skins can be placed simply in the root of the `Images` folder, later in the Xcode project it will be the `default` atlas:
+When you have skins, it will be a good idea to spread out the images for a particular skin in the folder with appropriate name. Images that are used independently of skins can be placed simply in the root of the `Images` folder, later in the Xcode project it will be the `default` atlas:
 
 *images/wiki/assets/spine_wiki_assets_spine_skins*
 
->Technically it doesn't matter how you organize the images in the Spine project. Spine itself there are no restrictions for this. We just organize the images in such a way that they are easier to spread out into Xcode atlases.
+### Default atlas
 
+If you have no skins for the character. In this case, simply place all images in the `Images` folder of the Spine project. Later, they will be used as the `default` atlas in Xcode:
+
+*images/wiki/assets/spine_wiki_assets_spine_no_skins*
+
+### Atlases with certain names
+
+Images for atlases with a certain name are added to subfolders inside the `Images` folder:
+
+*images/wiki/assets/spine_wiki_assets_spine_no_default*
+
+>Technically it doesn't matter how you organize the images in the Spine project. Spine itself there are no restrictions for this. We just organize the images in such a way that they are easier to spread out into Xcode atlases, and we could have them properly loaded into SpriteKit.
+
+## Adding images to Xcode project
+
+### Folder
+
+Inside the asset catalog `.xcassets` create a new folder. In this folder further we will create sprite atlases for our character:
+
+*image*
+
+Choose a name for the folder that makes sense in the context of your project and is understandable to you. Later, we will need this name in the project code.
+
+### Sprite Atlases
+
+Inside the folder, create a new sprite atlas:
+
+*image*
+
+Add images to the atlas an additional versions of images for other resolutions:
+
+*image*
+
+By the way, you can add image versions for each platform if you need:
+
+*image*
+
+In the end, it should look something like this:
+
+*image*
+
+This is how the structure of the `Images` folder in the Spine project should look compared to the structure of atlases in the Xcode project:
+
+*image*
+
+### Namespaces
+
+You **must** enable the `Provides Namespace` option on the folder and all nested atlases in Xcode'a attribute inspector:
+
+![](https://github.com/maxgribov/Spine/blob/develop/images/spine_readme_assets_namespace.png)
+
+>If you forget to enable this option, the library will simply not be able to upload images for your character
