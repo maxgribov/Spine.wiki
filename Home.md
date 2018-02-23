@@ -1,5 +1,3 @@
-# Documentation
-
 <table>
   <tr>
     <td>[[Assets]]</td>
