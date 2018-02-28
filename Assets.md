@@ -8,7 +8,7 @@ The library uses the native SpriteKit texture atlases ([SKTextureAtlas](https://
 
 Apple devices have screens with different resolutions, so we usually have to prepare multiple versions of the same image:
 
-*images/wiki/assets/spine_wiki_assets_raw_images*
+![](https://github.com/maxgribov/Spine/blob/develop/images/wiki/assets/spine_wiki_assets_raw_images.png)
 
 Since Spine doesn't support multiple resolution images, just use basic version image as `orange_bottle.png` from the example above. Use version `@2x` or `@3x` will lead to the fact that the size of the character when you import in Xcode will be incorrect.
 
@@ -18,19 +18,19 @@ Since Spine doesn't support multiple resolution images, just use basic version i
 
 The Spine project always has a default skin named **default** that is created automatically. All images in the root of the `Images` folder must be added to the `default` atlas in the Xcode project later:
 
-*spine_wiki_assets_spine_default*
+![](https://github.com/maxgribov/Spine/blob/develop/images/wiki/assets/spine_wiki_assets_spine_default.png)
 
 ### Named skin
 
 For each of the skin with the certain name, create a folder with an appropriate name and put all the images for this skin in it:
 
-*images/wiki/assets/spine_wiki_assets_spine_no_default*
+![](https://github.com/maxgribov/Spine/blob/develop/images/wiki/assets/spine_wiki_assets_spine_named.png)
 
 ### Multiple skins 
 
 If you have several skins, you must spread out images on folders with the appropriate names. Images not related to any particular skins should be in the root of folder `Images`:
 
-*images/wiki/assets/spine_wiki_assets_spine_skins*
+![](https://github.com/maxgribov/Spine/blob/develop/images/wiki/assets/spine_wiki_assets_spine_multiple.png)
 
 >Technically it doesn't matter how you organize the images in the Spine project. Spine itself there are no restrictions for this. We just organize the images in such a way that they are easier to spread out into Xcode atlases, and we could have them properly loaded into SpriteKit.
 
@@ -40,7 +40,7 @@ If you have several skins, you must spread out images on folders with the approp
 
 Inside the asset catalog `.xcassets` create a new folder. In this folder further we will create sprite atlases for our character:
 
-*image*
+![](https://github.com/maxgribov/Spine/blob/develop/images/wiki/assets/spine_wiki_assets_folder.png)
 
 Choose a name for the folder that makes sense in the context of your project and is understandable to you. Later, we will need this name in the project code.
 
@@ -48,23 +48,23 @@ Choose a name for the folder that makes sense in the context of your project and
 
 Inside the folder, create a new sprite atlas:
 
-*image*
+![](https://github.com/maxgribov/Spine/blob/develop/images/wiki/assets/spine_wiki_assets_atlas.png)
 
-Add images to the atlas an additional versions of images for other resolutions:
+Add images to the atlas and additional versions of images for other resolutions:
 
-*image*
+![](https://github.com/maxgribov/Spine/blob/develop/images/wiki/assets/spine_wiki_assets_atlas_sprites.png)
 
 By the way, you can add image versions for each platform if you need:
 
-*image*
+![](https://github.com/maxgribov/Spine/blob/develop/images/wiki/assets/spine_wiki_assets_sprite_resoulutions.png)
 
 In the end, it should look something like this:
 
-*image*
+![](https://github.com/maxgribov/Spine/blob/develop/images/wiki/assets/spine_wiki_assets_final.png)
 
 This is how the structure of the `Images` folder in the Spine project should look compared to the structure of atlases in the Xcode project:
 
-*image*
+![](https://github.com/maxgribov/Spine/blob/develop/images/spine_readme_assets.png)
 
 ### Namespaces
 
